@@ -1,0 +1,45 @@
+2026-10-01 16:01:12.951 +05:30 [INF] Now listening on: https://localhost:7118
+2026-10-01 16:01:13.031 +05:30 [INF] Now listening on: http://localhost:5112
+2026-10-01 16:01:13.312 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-01 16:01:13.315 +05:30 [INF] Hosting environment: Development
+2026-10-01 16:01:13.317 +05:30 [INF] Content root path: C:\Users\USER\source\repos\bookstoreapp\BookStoreApp.Api
+2026-10-01 16:08:48.717 +05:30 [INF] Now listening on: https://localhost:7118
+2026-10-01 16:08:48.832 +05:30 [INF] Now listening on: http://localhost:5112
+2026-10-01 16:08:48.970 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-01 16:08:48.975 +05:30 [INF] Hosting environment: Development
+2026-10-01 16:08:48.977 +05:30 [INF] Content root path: C:\Users\USER\source\repos\bookstoreapp\BookStoreApp.Api
+2026-10-01 16:14:36.826 +05:30 [INF] Now listening on: https://localhost:7118
+2026-10-01 16:14:36.893 +05:30 [INF] Now listening on: http://localhost:5112
+2026-10-01 16:14:37.111 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-01 16:14:37.270 +05:30 [INF] Hosting environment: Development
+2026-10-01 16:14:37.274 +05:30 [INF] Content root path: C:\Users\USER\source\repos\bookstoreapp\BookStoreApp.Api
+2026-10-01 16:31:39.033 +05:30 [INF] Now listening on: https://localhost:7118
+2026-10-01 16:31:39.112 +05:30 [INF] Now listening on: http://localhost:5112
+2026-10-01 16:31:39.223 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-01 16:31:39.227 +05:30 [INF] Hosting environment: Development
+2026-10-01 16:31:39.229 +05:30 [INF] Content root path: C:\Users\USER\source\repos\bookstoreapp\BookStoreApp.Api
+2026-10-01 16:32:51.577 +05:30 [INF] Now listening on: https://localhost:7118
+2026-10-01 16:32:51.664 +05:30 [INF] Now listening on: http://localhost:5112
+2026-10-01 16:32:51.771 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-01 16:32:51.783 +05:30 [INF] Hosting environment: Development
+2026-10-01 16:32:51.787 +05:30 [INF] Content root path: C:\Users\USER\source\repos\bookstoreapp\BookStoreApp.Api
+2026-10-01 16:36:18.450 +05:30 [INF] Now listening on: https://localhost:7118
+2026-10-01 16:36:18.518 +05:30 [INF] Now listening on: http://localhost:5112
+2026-10-01 16:36:18.640 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-01 16:36:18.650 +05:30 [INF] Hosting environment: Development
+2026-10-01 16:36:18.655 +05:30 [INF] Content root path: C:\Users\USER\source\repos\bookstoreapp\BookStoreApp.Api
+2026-10-01 16:36:27.932 +05:30 [INF] Now listening on: https://localhost:7118
+2026-10-01 16:36:28.025 +05:30 [INF] Now listening on: http://localhost:5112
+2026-10-01 16:36:28.208 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-01 16:36:28.214 +05:30 [INF] Hosting environment: Development
+2026-10-01 16:36:28.217 +05:30 [INF] Content root path: C:\Users\USER\source\repos\bookstoreapp\BookStoreApp.Api
+2026-10-01 16:37:44.229 +05:30 [INF] Now listening on: https://localhost:7118
+2026-10-01 16:37:44.317 +05:30 [INF] Now listening on: http://localhost:5112
+2026-10-01 16:37:44.615 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-01 16:37:44.618 +05:30 [INF] Hosting environment: Development
+2026-10-01 16:37:44.639 +05:30 [INF] Content root path: C:\Users\USER\source\repos\bookstoreapp\BookStoreApp.Api
+2026-10-01 16:49:03.735 +05:30 [INF] Now listening on: https://localhost:7118
+2026-10-01 16:49:03.837 +05:30 [INF] Now listening on: http://localhost:5112
+2026-10-01 16:49:04.000 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-01 16:49:04.003 +05:30 [INF] Hosting environment: Development
+2026-10-01 16:49:04.005 +05:30 [INF] Content root path: C:\Users\USER\source\repos\bookstoreapp\BookStoreApp.Api

@@ -1,0 +1,14 @@
+2026-09-30 13:04:24.201 +05:30 [INF] Now listening on: https://localhost:7118
+2026-09-30 13:04:24.287 +05:30 [INF] Now listening on: http://localhost:5112
+2026-09-30 13:04:24.466 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-09-30 13:04:24.483 +05:30 [INF] Hosting environment: Development
+2026-09-30 13:04:24.487 +05:30 [INF] Content root path: C:\Users\USER\source\repos\bookstoreapp\BookStoreApp.Api
+2026-09-30 14:58:19.893 +05:30 [INF] Now listening on: https://localhost:7118
+2026-09-30 14:58:19.967 +05:30 [INF] Now listening on: http://localhost:5112
+2026-09-30 14:58:20.130 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-09-30 14:58:20.132 +05:30 [INF] Hosting environment: Development
+2026-09-30 14:58:20.134 +05:30 [INF] Content root path: C:\Users\USER\source\repos\bookstoreapp\BookStoreApp.Api
+2026-09-30 14:59:10.242 +05:30 [INF] Made call to Weather Endpoint.
+2026-09-30 14:59:10.355 +05:30 [ERR] fatal error occured.
+System.Exception: This is our logging test exception.
+   at BookStoreApp.Api.Controllers.WeatherForecastController.Get() in C:\Users\USER\source\repos\bookstoreapp\BookStoreApp.Api\Controllers\WeatherForecastController.cs:line 27
