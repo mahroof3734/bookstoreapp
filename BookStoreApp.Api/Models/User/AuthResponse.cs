@@ -1,4 +1,4 @@
-﻿namespace BookStoreApp.API.Models.User
+﻿namespace BookStoreApp.Api.Models.User
 {
     public class AuthResponse
     {

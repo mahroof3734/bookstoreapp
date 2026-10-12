@@ -17,7 +17,7 @@ namespace BookStoreApp.Api.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "8.0.31")
+                .HasAnnotation("ProductVersion", "8.0.0")
                 .HasAnnotation("Relational:MaxIdentifierLength", 128);
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
@@ -99,7 +99,7 @@ namespace BookStoreApp.Api.Migrations
                         {
                             Id = "8e448afa-f008-446e-a52f-13c449803c2e",
                             AccessFailedCount = 0,
-                            ConcurrencyStamp = "f6394476-b99c-4c26-9148-86a82b37a764",
+                            ConcurrencyStamp = "28a0fdda-fe49-4655-a5bd-0331a429bf68",
                             Email = "admin@bookstore.com",
                             EmailConfirmed = false,
                             FirstName = "System",
@@ -107,9 +107,9 @@ namespace BookStoreApp.Api.Migrations
                             LockoutEnabled = false,
                             NormalizedEmail = "ADMIN@BOOKSTORE.COM",
                             NormalizedUserName = "ADMIN@BOOKSTORE.COM",
-                            PasswordHash = "AQAAAAIAAYagAAAAELY656eX1NQvyoK3d2NLr2SshnDNSAQB5QprVpdJ4I4vABn67vmw2C/PGdz82mfE0w==",
+                            PasswordHash = "AQAAAAIAAYagAAAAEA4ZiUAh+elm5eKpHVSKWjZapPxTT64uIp0sM8yVc0U1m5aFF/0US2bT9K0OewAOfQ==",
                             PhoneNumberConfirmed = false,
-                            SecurityStamp = "c6999910-ce8c-4d09-9bfc-9fff47400bcd",
+                            SecurityStamp = "e54f3084-947b-4d66-8003-645df7f42e49",
                             TwoFactorEnabled = false,
                             UserName = "admin@bookstore.com"
                         },
@@ -117,7 +117,7 @@ namespace BookStoreApp.Api.Migrations
                         {
                             Id = "30a24107-d279-4e37-96fd-01af5b38cb27",
                             AccessFailedCount = 0,
-                            ConcurrencyStamp = "046f2948-82dd-412d-a06f-9d5d93f9cd70",
+                            ConcurrencyStamp = "7f53e2d6-6ec3-4c8e-8326-04745c3e787c",
                             Email = "user@bookstore.com",
                             EmailConfirmed = false,
                             FirstName = "System",
@@ -125,9 +125,9 @@ namespace BookStoreApp.Api.Migrations
                             LockoutEnabled = false,
                             NormalizedEmail = "USER@BOOKSTORE.COM",
                             NormalizedUserName = "USER@BOOKSTORE.COM",
-                            PasswordHash = "AQAAAAIAAYagAAAAEKwpHPWNfbD+azWc/M/dGO15HiXQuIHn/PkhHVJS8YoziB/nPcJ/lP4Rayh9Nl8FUg==",
+                            PasswordHash = "AQAAAAIAAYagAAAAELcOX9VYqg1ZhvO6AbJZtigbpEQJPAq7SRKaMWy379FbXfAvGjZ0/jSCjFB+y7epSQ==",
                             PhoneNumberConfirmed = false,
-                            SecurityStamp = "2f897a38-8ce2-4c31-83c8-623172a8a403",
+                            SecurityStamp = "9b5b453f-b9cc-4de7-9d58-9e019840ae16",
                             TwoFactorEnabled = false,
                             UserName = "user@bookstore.com"
                         });
