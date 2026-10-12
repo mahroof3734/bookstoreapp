@@ -1,7 +1,20 @@
-﻿namespace BookStoreApp.Api.Models.Author
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace BookStoreApp.Api.Models.Author
 {
-    public class AuthorUpdateDto
+    public class AuthorUpdateDto : BaseDto
     {
-        internal int id;
+        public int Id { get; set; }
+        [Required]
+        [StringLength(50)]
+        public string FirstName { get; set; }
+
+        [Required]
+        [StringLength(50)]
+        public string LastName { get; set; }
+
+        [StringLength(250)]
+        public string Bio { get; set; }
+        // Add other properties as needed
     }
 }
