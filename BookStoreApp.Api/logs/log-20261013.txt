@@ -1,0 +1,19 @@
+2026-10-13 12:10:13.354 +05:30 [INF] Now listening on: https://localhost:7118
+2026-10-13 12:10:13.417 +05:30 [INF] Now listening on: http://localhost:5112
+2026-10-13 12:10:13.769 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-13 12:10:13.772 +05:30 [INF] Hosting environment: Development
+2026-10-13 12:10:13.775 +05:30 [INF] Content root path: C:\Users\USER\source\repos\bookstoreapp\BookStoreApp.Api
+2026-10-13 12:15:03.038 +05:30 [WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-10-13 12:15:03.338 +05:30 [INF] Registration Attempt for user@example.com 
+2026-10-13 12:15:47.341 +05:30 [INF] Registration Attempt for user@example.com 
+2026-10-13 12:16:45.979 +05:30 [INF] Login Attempt for user@example.com 
+2026-10-13 12:24:20.441 +05:30 [INF] Now listening on: https://localhost:7118
+2026-10-13 12:24:20.516 +05:30 [INF] Now listening on: http://localhost:5112
+2026-10-13 12:24:20.802 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-13 12:24:20.805 +05:30 [INF] Hosting environment: Development
+2026-10-13 12:24:20.811 +05:30 [INF] Content root path: C:\Users\USER\source\repos\bookstoreapp\BookStoreApp.Api
+2026-10-13 12:44:35.168 +05:30 [INF] Now listening on: https://localhost:7118
+2026-10-13 12:44:35.225 +05:30 [INF] Now listening on: http://localhost:5112
+2026-10-13 12:44:35.332 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-13 12:44:35.335 +05:30 [INF] Hosting environment: Development
+2026-10-13 12:44:35.338 +05:30 [INF] Content root path: C:\Users\USER\source\repos\bookstoreapp\BookStoreApp.Api

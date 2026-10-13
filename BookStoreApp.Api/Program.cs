@@ -1,5 +1,5 @@
 using BookStoreApp.Api.Configurations;
-using BookStoreApp.API.Data;
+using BookStoreApp.Api.Data;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
